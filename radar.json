@@ -33,8 +33,8 @@
     "v2:2026-12-01",
     "v2:2026-12-02",
     "v2:2026-12-03",
-    "v28:multiplatform:diagnostic:2026-12-04:fe19cdc6217c973d45c235ca020419d7b35cfd799673633b0cb765114188ab42",
-    "v2:2026-12-04"
+    "v2:2026-12-04",
+    "v28:multiplatform:diagnostic:2026-12-05:fe19cdc6217c973d45c235ca020419d7b35cfd799673633b0cb765114188ab42"
   ],
   "campaigns": {
     "https://www.bitdegree.org/guilds/ledger/ledger-atom-the-future-of-crypto-security": {
@@ -692,9 +692,9 @@
         "score": 0,
         "priority": "baixa"
       },
-      "last_seen": "2026-12-04T21:30:11.331046+00:00",
+      "last_seen": "2026-12-05T01:49:25.814639+00:00",
       "pending_event": null,
-      "last_checked": "2026-12-04T21:30:01.528347+00:00"
+      "last_checked": "2026-12-05T01:49:15.915392+00:00"
     },
     "https://www.okx.com/pt-br/help/trade-like-a-pro-hype-rules": {
       "first_seen": "2026-11-08T22:15:54.482837+00:00",
@@ -731,9 +731,9 @@
         "score": 0,
         "priority": "baixa"
       },
-      "last_seen": "2026-12-04T21:30:11.331071+00:00",
+      "last_seen": "2026-12-05T01:49:25.814681+00:00",
       "pending_event": null,
-      "last_checked": "2026-12-04T21:30:06.894579+00:00"
+      "last_checked": "2026-12-05T01:49:21.373364+00:00"
     },
     "https://raw.githubusercontent.com/anza-xyz/agave/master/SECURITY.md": {
       "first_seen": "2026-11-09T08:01:09.974020+00:00",
@@ -771,9 +771,9 @@
         "score": 0,
         "priority": "baixa"
       },
-      "last_seen": "2026-12-04T21:30:11.331006+00:00",
+      "last_seen": "2026-12-05T01:49:25.814556+00:00",
       "pending_event": null,
-      "last_checked": "2026-12-04T21:29:48.300423+00:00"
+      "last_checked": "2026-12-05T01:49:03.154329+00:00"
     }
   },
   "source_health": {
@@ -827,8 +827,8 @@
       "ok": true,
       "candidates": 14,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:20.861771+00:00",
-      "last_collected_at": "2026-12-04T21:29:21.102448+00:00",
+      "last_attempt_at": "2026-12-05T01:48:29.093073+00:00",
+      "last_collected_at": "2026-12-05T01:48:29.428377+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -841,7 +841,7 @@
           "url": "https://blog.ethereum.org/en/feed.xml",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:20.988979+00:00",
+          "attempted_at": "2026-12-05T01:48:29.304198+00:00",
           "content_type": "application/xml"
         }
       ],
@@ -853,8 +853,8 @@
       "ok": true,
       "candidates": 15,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:21.103889+00:00",
-      "last_collected_at": "2026-12-04T21:29:21.337685+00:00",
+      "last_attempt_at": "2026-12-05T01:48:29.430345+00:00",
+      "last_collected_at": "2026-12-05T01:48:29.685787+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -867,112 +867,112 @@
           "url": "https://chain.link/blog",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:21.204616+00:00",
+          "attempted_at": "2026-12-05T01:48:29.497861+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/link-nyc-recap-2026",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:21.703738+00:00",
+          "attempted_at": "2026-12-05T01:48:29.979565+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/introducing-chainlink-fulcrum",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:22.236046+00:00",
+          "attempted_at": "2026-12-05T01:48:30.476735+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/introducing-chainlink-custodysync",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:22.735999+00:00",
+          "attempted_at": "2026-12-05T01:48:30.977434+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/chainlink-banking-capital-markets-announcements",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:23.178252+00:00",
+          "attempted_at": "2026-12-05T01:48:31.476952+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/chainlink-oracle-platform",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:23.724385+00:00",
+          "attempted_at": "2026-12-05T01:48:31.981972+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/the-swift-and-chainlink-partnership",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:24.171032+00:00",
+          "attempted_at": "2026-12-05T01:48:32.481803+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/introducing-chainlink-runtime-environment",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:24.719187+00:00",
+          "attempted_at": "2026-12-05T01:48:32.983504+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/united-states-financial-system-3-0",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:25.218342+00:00",
+          "attempted_at": "2026-12-05T01:48:33.476542+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/what-crypto-is-really-about",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:25.710112+00:00",
+          "attempted_at": "2026-12-05T01:48:33.983089+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/convergence-hackathon-winners",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:26.221911+00:00",
+          "attempted_at": "2026-12-05T01:48:34.485776+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/5-ways-to-build-with-cre",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:26.727920+00:00",
+          "attempted_at": "2026-12-05T01:48:34.982364+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/ccip-v1-6-is-now-live",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:27.209432+00:00",
+          "attempted_at": "2026-12-05T01:48:35.479331+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/empowering-developers-with-the-cct-standard",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:27.719105+00:00",
+          "attempted_at": "2026-12-05T01:48:35.985374+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/introducing-chainlink-24-7",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:28.227354+00:00",
+          "attempted_at": "2026-12-05T01:48:36.481369+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://chain.link/blog/quarterly-review-q3-2026",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:28.729866+00:00",
+          "attempted_at": "2026-12-05T01:48:36.984316+00:00",
           "content_type": "text/html; charset=utf-8"
         }
       ],
@@ -984,8 +984,8 @@
       "ok": true,
       "candidates": 12,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:28.830719+00:00",
-      "last_collected_at": "2026-12-04T21:29:29.226420+00:00",
+      "last_attempt_at": "2026-12-05T01:48:37.169909+00:00",
+      "last_collected_at": "2026-12-05T01:48:37.351805+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -998,91 +998,91 @@
           "url": "https://optimism.io/blog",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:29.070895+00:00",
+          "attempted_at": "2026-12-05T01:48:37.252061+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/op-mainnet-growing-role-in-onchain-finance",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:29.562864+00:00",
+          "attempted_at": "2026-12-05T01:48:37.816028+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/whitechain-moving-to-ethereum-layer-2-op-stack",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:30.069947+00:00",
+          "attempted_at": "2026-12-05T01:48:38.318731+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/before-you-build-a-chain",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:30.548800+00:00",
+          "attempted_at": "2026-12-05T01:48:38.794113+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/op-enterprise-now-supports-soneium",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:31.048289+00:00",
+          "attempted_at": "2026-12-05T01:48:39.317729+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/datachain-optimism-foundation-mou-on-chain-financial-infrastructure-japan",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:31.527922+00:00",
+          "attempted_at": "2026-12-05T01:48:39.794911+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/xstocks-native-op-mainnet-ether-fi-launch",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:32.047875+00:00",
+          "attempted_at": "2026-12-05T01:48:40.297067+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/soneium-2-tokenized-ip-op-enterprise",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:32.524423+00:00",
+          "attempted_at": "2026-12-05T01:48:40.800440+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/meritz-securities-optimism-mou-tokenized-financial-assets",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:33.033329+00:00",
+          "attempted_at": "2026-12-05T01:48:41.289071+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/upgrade-20-preparing-the-fault-proof-system-for-interop",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:33.530807+00:00",
+          "attempted_at": "2026-12-05T01:48:41.868131+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/kb-securities-securitize-optimism-tokenized-funds-op-mainnet",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:34.056301+00:00",
+          "attempted_at": "2026-12-05T01:48:42.299886+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/toss-komsco-payment-test-optimism",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:34.546744+00:00",
+          "attempted_at": "2026-12-05T01:48:42.807562+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://optimism.io/blog/enterprise-account-abstraction-smart-accounts",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:35.064220+00:00",
+          "attempted_at": "2026-12-05T01:48:43.293492+00:00",
           "content_type": "text/html; charset=utf-8"
         }
       ],
@@ -1094,8 +1094,8 @@
       "ok": true,
       "candidates": 12,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:35.145757+00:00",
-      "last_collected_at": "2026-12-04T21:29:35.442694+00:00",
+      "last_attempt_at": "2026-12-05T01:48:43.362796+00:00",
+      "last_collected_at": "2026-12-05T01:48:43.635079+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1108,176 +1108,176 @@
           "url": "https://www.starknet.io/blog/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:35.416311+00:00",
+          "attempted_at": "2026-12-05T01:48:43.597820+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/quantum-resistance",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:36.311145+00:00",
+          "attempted_at": "2026-12-05T01:48:44.520395+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/quantum-resistance/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:36.520368+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:44.645220+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/push-to-private",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:37.293605+00:00",
+          "attempted_at": "2026-12-05T01:48:45.525642+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/push-to-private/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:37.649251+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:45.645388+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/compliance-layer-onchain-privacy-strk20",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:38.474213+00:00",
+          "attempted_at": "2026-12-05T01:48:46.475165+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/compliance-layer-onchain-privacy-strk20/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:38.786755+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:46.647340+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/coding-agents-containers-sandboxes-developer-secrets",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:39.552858+00:00",
+          "attempted_at": "2026-12-05T01:48:47.467828+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/coding-agents-containers-sandboxes-developer-secrets/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:39.740108+00:00",
+          "attempted_at": "2026-12-05T01:48:47.661633+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/privacy-features-for-usdc-on-starknet",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:40.739367+00:00",
+          "attempted_at": "2026-12-05T01:48:48.460052+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/privacy-features-for-usdc-on-starknet/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:41.012082+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:48.644428+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starkscan-explorer-data-api",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:41.785132+00:00",
+          "attempted_at": "2026-12-05T01:48:49.791091+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starkscan-explorer-data-api/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:41.989147+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:49.877000+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-is-live-private-bitcoin-arrives-on-starknet",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:42.503639+00:00",
+          "attempted_at": "2026-12-05T01:48:50.681527+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-is-live-private-bitcoin-arrives-on-starknet/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:42.984849+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:50.886597+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-user-guide",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:43.853192+00:00",
+          "attempted_at": "2026-12-05T01:48:52.082079+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-user-guide/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:44.038834+00:00",
+          "attempted_at": "2026-12-05T01:48:52.249604+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-launch-guide-bridging-wallets-and-incentives",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:44.793406+00:00",
+          "attempted_at": "2026-12-05T01:48:53.668092+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/strkbtc-launch-guide-bridging-wallets-and-incentives/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:45.021446+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:55.467573+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/s-two-is-live-on-starknet-mainnet-the-fastest-prover-for-a-more-private-future",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:45.785548+00:00",
+          "attempted_at": "2026-12-05T01:48:55.973380+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/s-two-is-live-on-starknet-mainnet-the-fastest-prover-for-a-more-private-future/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:46.008320+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:48:57.993337+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starknet-grinta-the-architecture-of-a-more-decentralized-future",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:46.885850+00:00",
+          "attempted_at": "2026-12-05T01:48:58.541167+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starknet-grinta-the-architecture-of-a-more-decentralized-future/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:47.010387+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:49:00.544760+00:00",
+          "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starknet-foundation-delegation-program",
           "status": 301,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:47.979083+00:00",
+          "attempted_at": "2026-12-05T01:49:01.126584+00:00",
           "content_type": "text/html; charset=UTF-8"
         },
         {
           "url": "https://www.starknet.io/blog/starknet-foundation-delegation-program/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:48.065277+00:00",
-          "content_type": "text/html; charset=utf-8"
+          "attempted_at": "2026-12-05T01:49:03.026300+00:00",
+          "content_type": "text/html; charset=UTF-8"
         }
       ],
       "verification_failures": 0,
@@ -1288,8 +1288,8 @@
       "ok": true,
       "candidates": 1,
       "analyzed": 1,
-      "last_attempt_at": "2026-12-04T21:29:48.161239+00:00",
-      "last_collected_at": "2026-12-04T21:29:48.300198+00:00",
+      "last_attempt_at": "2026-12-05T01:49:03.091235+00:00",
+      "last_collected_at": "2026-12-05T01:49:03.154077+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1302,7 +1302,7 @@
           "url": "https://raw.githubusercontent.com/anza-xyz/agave/master/SECURITY.md",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:48.299809+00:00",
+          "attempted_at": "2026-12-05T01:49:03.153620+00:00",
           "content_type": "text/plain; charset=utf-8"
         }
       ],
@@ -1327,8 +1327,8 @@
       "ok": true,
       "candidates": 4,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:48.409184+00:00",
-      "last_collected_at": "2026-12-04T21:29:48.581106+00:00",
+      "last_attempt_at": "2026-12-05T01:49:03.336314+00:00",
+      "last_collected_at": "2026-12-05T01:49:03.400586+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1341,7 +1341,7 @@
           "url": "https://blog.arbitrum.io/rss/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:48.554067+00:00",
+          "attempted_at": "2026-12-05T01:49:03.378329+00:00",
           "content_type": "application/rss+xml; charset=utf-8"
         }
       ],
@@ -1353,8 +1353,8 @@
       "ok": true,
       "candidates": 15,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:48.583142+00:00",
-      "last_collected_at": "2026-12-04T21:29:48.722609+00:00",
+      "last_attempt_at": "2026-12-05T01:49:03.403606+00:00",
+      "last_collected_at": "2026-12-05T01:49:03.635294+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1367,7 +1367,7 @@
           "url": "https://www.base.org/blog/rss.xml",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:48.710253+00:00",
+          "attempted_at": "2026-12-05T01:49:03.613273+00:00",
           "content_type": "application/rss+xml; charset=utf-8"
         }
       ],
@@ -1379,8 +1379,8 @@
       "ok": true,
       "candidates": 12,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:48.723122+00:00",
-      "last_collected_at": "2026-12-04T21:29:49.397687+00:00",
+      "last_attempt_at": "2026-12-05T01:49:03.636022+00:00",
+      "last_collected_at": "2026-12-05T01:49:03.816614+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1393,91 +1393,91 @@
           "url": "https://polygon.technology/blog",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:49.364806+00:00",
+          "attempted_at": "2026-12-05T01:49:03.761725+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/polygon-oms-supports-base",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:49.841822+00:00",
+          "attempted_at": "2026-12-05T01:49:04.250394+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/polygon-post-quantum-readiness",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:50.365912+00:00",
+          "attempted_at": "2026-12-05T01:49:04.747904+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/fast-confirmations-polygon-chain",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:50.849020+00:00",
+          "attempted_at": "2026-12-05T01:49:05.243344+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/credit-coop-live-polygon-open-money-stack",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:51.349308+00:00",
+          "attempted_at": "2026-12-05T01:49:05.743332+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/secure-wallets-for-everyday-payments",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:51.912924+00:00",
+          "attempted_at": "2026-12-05T01:49:06.245298+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/bennu-live-polygon-open-money-stack",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:52.334876+00:00",
+          "attempted_at": "2026-12-05T01:49:06.740585+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/agglayer-v1",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:52.854524+00:00",
+          "attempted_at": "2026-12-05T01:49:07.304153+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/nuvera-polygon-oms-stablecoin-settlement",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:53.417589+00:00",
+          "attempted_at": "2026-12-05T01:49:07.778810+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/how-to-simplify-user-onboarding-for-a-web3-app",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:53.863277+00:00",
+          "attempted_at": "2026-12-05T01:49:08.240705+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/sofiusd-lands-on-polygon",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:54.340151+00:00",
+          "attempted_at": "2026-12-05T01:49:08.747813+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/trails-partners-with-foresight-to-bring-1-click-fund-flows-to-prediction-markets",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:54.889906+00:00",
+          "attempted_at": "2026-12-05T01:49:09.237301+00:00",
           "content_type": "text/html"
         },
         {
           "url": "https://polygon.technology/blog/scaling-web3-apps-without-sacrificing-ux",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:55.382220+00:00",
+          "attempted_at": "2026-12-05T01:49:09.786185+00:00",
           "content_type": "text/html"
         }
       ],
@@ -1489,8 +1489,8 @@
       "ok": true,
       "candidates": 10,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:29:55.471285+00:00",
-      "last_collected_at": "2026-12-04T21:29:55.845701+00:00",
+      "last_attempt_at": "2026-12-05T01:49:09.949216+00:00",
+      "last_collected_at": "2026-12-05T01:49:10.350461+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1503,77 +1503,77 @@
           "url": "https://www.zksync.io/blog",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:55.807508+00:00",
+          "attempted_at": "2026-12-05T01:49:10.316474+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/zksync-era-testnet-chain-312",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:56.243838+00:00",
+          "attempted_at": "2026-12-05T01:49:10.566072+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/xsolla-zk-open-network-game-commerce",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:56.645636+00:00",
+          "attempted_at": "2026-12-05T01:49:11.068129+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/matter-labs-completes-soc-2-type-2-examination",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:57.130979+00:00",
+          "attempted_at": "2026-12-05T01:49:11.580388+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/introducing-prividium-commander",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:57.766392+00:00",
+          "attempted_at": "2026-12-05T01:49:12.091989+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/introducing-airbender-prime",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:58.238267+00:00",
+          "attempted_at": "2026-12-05T01:49:12.671876+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/prividium-japan-nexbridge",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:58.739888+00:00",
+          "attempted_at": "2026-12-05T01:49:13.147763+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/nexbridge-matter-labs-prividium-japan",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:59.255166+00:00",
+          "attempted_at": "2026-12-05T01:49:13.632743+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/sovereign-stack-open-source-finance",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:29:59.763306+00:00",
+          "attempted_at": "2026-12-05T01:49:14.189167+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/prividium-core-open-source",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:00.248161+00:00",
+          "attempted_at": "2026-12-05T01:49:14.642715+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.zksync.io/blog/open-sourcing-prividium-permissioning-engine",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:00.716483+00:00",
+          "attempted_at": "2026-12-05T01:49:15.159866+00:00",
           "content_type": "text/html; charset=utf-8"
         }
       ],
@@ -1585,8 +1585,8 @@
       "ok": true,
       "candidates": 3,
       "analyzed": 0,
-      "last_attempt_at": "2026-12-04T21:30:00.756559+00:00",
-      "last_collected_at": "2026-12-04T21:30:00.997638+00:00",
+      "last_attempt_at": "2026-12-05T01:49:15.216342+00:00",
+      "last_collected_at": "2026-12-05T01:49:15.410899+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1599,7 +1599,7 @@
           "url": "https://scroll.ghost.io/rss/",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:00.979158+00:00",
+          "attempted_at": "2026-12-05T01:49:15.384187+00:00",
           "content_type": "application/rss+xml; charset=utf-8"
         }
       ],
@@ -1611,8 +1611,8 @@
       "ok": true,
       "candidates": 20,
       "analyzed": 2,
-      "last_attempt_at": "2026-12-04T21:30:00.999220+00:00",
-      "last_collected_at": "2026-12-04T21:30:01.528079+00:00",
+      "last_attempt_at": "2026-12-05T01:49:15.413305+00:00",
+      "last_collected_at": "2026-12-05T01:49:15.915063+00:00",
       "http_status": 200,
       "status": "collected",
       "verification_errors": [],
@@ -1625,147 +1625,147 @@
           "url": "https://www.okx.com/pt-br/help/section/faq-rewards",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:01.496238+00:00",
+          "attempted_at": "2026-12-05T01:49:15.879139+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/deposit-match-faq",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:01.846160+00:00",
+          "attempted_at": "2026-12-05T01:49:16.258410+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/why-cant-i-withdraw-my-rewards",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:02.304408+00:00",
+          "attempted_at": "2026-12-05T01:49:16.802393+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/faq-tradeback-voucher",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:02.809765+00:00",
+          "attempted_at": "2026-12-05T01:49:17.284250+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/ofc-trade-and-earn-faq",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:03.293882+00:00",
+          "attempted_at": "2026-12-05T01:49:17.830615+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/what-is-the-new-user-full-rebate-program",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:03.798817+00:00",
+          "attempted_at": "2026-12-05T01:49:18.282375+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/vip-merch-reward",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:04.341235+00:00",
+          "attempted_at": "2026-12-05T01:49:18.791308+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/why-cant-i-join-a-campaign",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:04.857037+00:00",
+          "attempted_at": "2026-12-05T01:49:19.263559+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/community-feedback-program-terms-and-conditions",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:05.311067+00:00",
+          "attempted_at": "2026-12-05T01:49:19.767677+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-learn-to-earn-btc-halving-2024-event-rules",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:05.816744+00:00",
+          "attempted_at": "2026-12-05T01:49:20.266540+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-learn-to-earn-with-okx-and-ton-the-open-network-phase-two-event-rules",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:06.288167+00:00",
+          "attempted_at": "2026-12-05T01:49:20.781937+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-trading-rebate-card-terms-and-conditions",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:06.846477+00:00",
+          "attempted_at": "2026-12-05T01:49:21.307738+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/trade-like-a-pro-hype-rules",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:07.299846+00:00",
+          "attempted_at": "2026-12-05T01:49:21.772682+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-contract-voucher-and-usage-rules",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:07.798622+00:00",
+          "attempted_at": "2026-12-05T01:49:22.287489+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-web3-wallet-customer-review-reward-from-sourceforge-terms-and-conditions",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:08.295986+00:00",
+          "attempted_at": "2026-12-05T01:49:22.773232+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-customer-review-reward-from-sourceforge-terms-and-conditions",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:08.827085+00:00",
+          "attempted_at": "2026-12-05T01:49:23.273455+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/okx-candidate-privacy-notice",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:09.313216+00:00",
+          "attempted_at": "2026-12-05T01:49:23.769308+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/terms-of-service",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:09.828377+00:00",
+          "attempted_at": "2026-12-05T01:49:24.284253+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/privacy-policy-statement",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:10.360513+00:00",
+          "attempted_at": "2026-12-05T01:49:24.780413+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/risk-compliance-disclosure",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:10.804858+00:00",
+          "attempted_at": "2026-12-05T01:49:25.260078+00:00",
           "content_type": "text/html; charset=utf-8"
         },
         {
           "url": "https://www.okx.com/pt-br/help/whistleblower-notice",
           "status": 200,
           "attempt": 1,
-          "attempted_at": "2026-12-04T21:30:11.300159+00:00",
+          "attempted_at": "2026-12-05T01:49:25.752379+00:00",
           "content_type": "text/html; charset=utf-8"
         }
       ],
@@ -1948,7 +1948,7 @@
       "id": "binance",
       "permission": "AUTORIZACAO_NECESSARIA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -1960,7 +1960,7 @@
       "id": "coinmarketcap",
       "permission": "AUTORIZACAO_NECESSARIA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -1972,7 +1972,7 @@
       "id": "galxe",
       "permission": "API_OFICIAL",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2003,7 +2003,7 @@
       "id": "layer3",
       "permission": "AUTOMACAO_PROIBIDA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2015,7 +2015,7 @@
       "id": "zealy",
       "permission": "API_OFICIAL",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2048,7 +2048,7 @@
       "id": "intract",
       "permission": "AUTOMACAO_PROIBIDA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2060,7 +2060,7 @@
       "id": "questn",
       "permission": "AUTORIZACAO_NECESSARIA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2072,7 +2072,7 @@
       "id": "revolut",
       "permission": "ACESSO_PUBLICO_MANUAL",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
@@ -2084,7 +2084,7 @@
       "id": "bitdegree",
       "permission": "AUTOMACAO_PROIBIDA",
       "last_audit": "2026-11-08",
-      "last_execution": "2026-12-04T21:30:13.539119+00:00",
+      "last_execution": "2026-12-05T01:49:26.580005+00:00",
       "http_status": null,
       "errors": [],
       "campaigns_found": [],
